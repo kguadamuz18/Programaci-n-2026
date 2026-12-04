@@ -1,5 +1,6 @@
 """El mismo expediente, con Pandas y las mismas tres funciones."""
 
+import pandas as pd
 from pathlib import Path
 
 ARCHIVO_CSV = Path(__file__).with_name("atenciones.csv")
